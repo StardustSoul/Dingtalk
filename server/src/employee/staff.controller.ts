@@ -1,7 +1,7 @@
 import { Controller, Get, Post, Body, Query, Param } from '@nestjs/common';
 import { StaffService } from './staff.service';
-import { SyncDingtalkDto } from './dto/sync-dingtalk.dto';
-import { SyncWecomDto } from './dto/sync-wecom.dto';
+import { SyncDingtalkDto } from '../common/sync-dingtalk.dto';
+import { SyncWecomDto } from '../common/sync-wecom.dto';
 
 @Controller('staff')
 export class StaffController {

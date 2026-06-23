@@ -4,8 +4,8 @@ import { Model } from 'mongoose';
 import { Staff, StaffDocument } from './schemas/staff.schema';
 import { DingtalkClientService } from './dingtalk-client.service';
 import { WecomClientService } from './wecom-client.service';
-import { SyncDingtalkDto } from './dto/sync-dingtalk.dto';
-import { SyncWecomDto } from './dto/sync-wecom.dto';
+import { SyncDingtalkDto } from '../common/sync-dingtalk.dto';
+import { SyncWecomDto } from '../common/sync-wecom.dto';
 
 @Injectable()
 export class StaffService {

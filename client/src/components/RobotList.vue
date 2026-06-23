@@ -68,8 +68,10 @@ async function handleDelete(robot: Robot) {
         type: 'warning',
       },
     );
-    emit('delete', robot._id);
-    ElMessage.success('删除成功');
+    if (robot._id) {
+      emit('delete', robot._id);
+      ElMessage.success('删除成功');
+    }
   } catch {
     // 用户取消
   }
